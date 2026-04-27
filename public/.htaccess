@@ -1,0 +1,9 @@
+DirectoryIndex login.index.php index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Direct any request that maps to a real file or directory through unchanged.
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+</IfModule>
